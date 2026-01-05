@@ -1,0 +1,306 @@
+body{
+    background-image: url(images/background.png);
+    background-attachment: fixed;
+    margin: 0px;
+    background-size: 700px;
+}
+
+#sayfa{
+    width: 1000px;
+    margin: auto;
+    background-color: black;
+
+    
+}
+#logo{
+    padding: 25px;
+
+    height: 150px;
+    background-color:gold;
+
+    
+}
+#logo img{
+
+    height: 150px;
+    float: left;
+    margin-right: 100px;
+    position: absolute;
+    z-index: 999;
+
+    
+}
+
+#logo h2{
+    margin-left: 250px;
+
+    color: black;
+    font-size: 1.5em;
+    margin-top: 0px;
+    
+
+}
+
+#logo h1{
+    margin-bottom: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 250px;
+
+    color:black;
+    font-size: 2.0em;
+}
+
+#menu{
+    background-color: black;
+    height: 50px;
+}
+#menu ul li{
+    float: left;
+    
+    }
+
+
+
+#menu ul{
+    margin: 0px;
+    overflow: hidden;
+
+    padding: 0px;
+    
+    background-color:gold;
+    list-style-type: none;
+
+}
+
+#menu  li a:hover{
+    background-color:rgb(0, 0, 0);
+
+    color: white;
+    
+
+
+}
+
+#menu  li a{
+    text-decoration: none;
+
+    padding: 16px;
+    font-size: 0.9em;
+    text-align: center;
+    color:black;
+    display: block;
+
+  
+}
+
+#icerik{
+    background-color:white;
+    padding: 20px;
+
+   
+} 
+
+#icerik p{
+    text-indent: 40px;
+
+    font-size: 1.3em;
+    text-align: justify;
+    line-height: 1.5em;
+
+}
+#icerik h1{
+    text-align: center;
+}
+ 
+
+#icerik ul li{
+    text-align: justify;
+
+    font-size: 1.3em;
+    line-height: 1.5em;
+
+}
+
+#icerik img.kucuk{
+    width: 401px;
+    margin-right: 15px;
+    float: left;
+    border: 2px solid rgb(7, 7, 7);
+
+
+}
+
+
+
+#icerik img.buyuk{
+    width: 800px;
+
+}
+
+#icerik .aka_kart img{
+    border: 3px solid white;
+
+    width: 250px;
+    box-shadow: 0px 0px 50px black;
+    border-radius: 50%;
+
+    height: 300px;
+
+
+
+}
+
+
+
+
+#icerik .aka_kart{
+    border: 1px dashed;
+
+    width: 300px;
+    height: 450px;
+}
+
+
+#icerik .aka_kart{
+   
+    text-align: center;
+    border-radius: 5px;
+    margin: 10px 10px;
+    float: left;
+    padding: 20px;
+    
+}
+
+#icerik .aka_kart h1.hoca_a {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.3em;
+
+
+}
+
+#icerik .aka_kart h2.bolum_a {
+    font-size: 1.3em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#icerik .aka_kart:hover{
+
+    background-color: #f9c71c;
+}
+#icerik .aka_kart a{
+    color: black;
+    text-decoration: none;
+
+}
+
+#icerik table{
+    border-collapse: collapse;
+    margin: auto;
+
+    width: 800px;
+}
+
+table th{
+    background-color: rgb(177, 184, 184);
+}
+table td,th{
+    width: 20px;
+    border: 1px solid;
+
+    text-align: center;
+
+}
+
+
+#icerik tr{
+    height: 30px;
+}
+#icerik table ,a{
+    text-decoration: none;
+    color:black;
+}
+#icerik ul ,li ,a{
+    list-style-type: none;
+
+}
+
+.pdf_sinav{
+    height: 45px;
+    width: 300px;
+}
+
+.pdf {
+    float: left;
+    margin-right: -30px;
+}
+
+.pdf_sinav:hover{
+    background-color: rgb(198, 193, 193);
+    
+    width: 305px;
+}
+.pdf_container{
+    border: 1px solid;
+    width:330px
+}
+
+.d_ornekleri:hover{
+    background-color: rgb(198, 193, 193);
+    
+    width: 325px;
+}
+
+.medyafoto:hover {
+
+    -webkit-transform: scale(1.5);
+     transform: scale(1.5); 
+     -ms-transform: scale(1.5); 
+
+   } 
+
+.altsayfa ul ,li,a:hover{
+    color:red;
+
+}
+
+.d_ornekleri{
+    height: 45px;
+    width: 300px;
+}
+
+
+
+#footer{
+
+    background-color: rgb(177, 184, 184);
+    height: 200px;
+}
+#solkutu{
+
+    width: 200px;
+    height: 175px;
+    float: left;
+    padding-left: 40px;
+    padding-top: 25px ;
+}
+#ortakutu{
+    
+    width: 500px;
+    height: 200px;
+    float: left;
+}
+#footer p , address{
+    font-size: 1.2em;
+    line-height: 1.5em;
+}
+
+#sagkutu{
+    width: 250px;
+    float: left ;
+   
+}
+#sagkutu p{
+
+    line-height: 0.8em;
+    font-size: 1.2em;
+
+}
